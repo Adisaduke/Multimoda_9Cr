@@ -1,0 +1,11 @@
+evaluation:
+  metrics: ["mae", "rmse", "r2", "mape"]
+  per_property: true
+  per_alloy_group: true
+  bootstrap:
+    enabled: true
+    n_resamples: 1000
+    confidence_level: 0.95
+  statistical_tests:
+    enabled: true
+    method: "wilcoxon"   # revisit if a different test is justified once real results exist

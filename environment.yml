@@ -1,0 +1,24 @@
+name: paper3-multimodal-9cr
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - scikit-learn
+  - scipy
+  - pytorch
+  - torchvision
+  - pyyaml
+  - matplotlib
+  - seaborn
+  - opencv
+  - pillow
+  - tqdm
+  - pip
+  - pip:
+      - shap
+      - grad-cam
+      - statsmodels

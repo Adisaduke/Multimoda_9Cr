@@ -1,0 +1,13 @@
+ablation:
+  variants:
+    - name: "composition_only"
+      use_image: false
+      use_composition: true
+    - name: "image_only"
+      use_image: true
+      use_composition: false
+    - name: "multimodal"
+      use_image: true
+      use_composition: true
+
+  compare_against_prior_work: true

@@ -1,0 +1,23 @@
+dataset:
+  name: "NETL_EDX_9Cr_Steels"
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  intermediate_dir: "data/intermediate"
+  metadata_dir: "data/metadata"
+
+  alloy_groups: ["HR", "CPJ", "P92"]
+
+  targets:
+    - yield_strength
+    - ultimate_tensile_strength
+    - elongation
+    - reduction_of_area
+
+  # Filled in once the raw dataset is inspected (Phase 2)
+  composition_columns: []
+  image_extension: ".png"
+
+  split:
+    strategy: "loocv"     # leave-one-out cross validation, per validation strategy lock
+    repeated_runs: 3
+    random_seed: 42

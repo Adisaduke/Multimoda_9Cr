@@ -1,0 +1,6 @@
+uncertainty:
+  method: "mc_dropout"
+  n_forward_passes: 30
+  prediction_interval: 0.95
+  report_per_property: true
+  report_per_alloy_group: true

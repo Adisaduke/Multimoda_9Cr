@@ -1,0 +1,25 @@
+model:
+  name: "multimodal_9cr_v1"
+
+  image_branch:
+    backbone: "resnet18"      # placeholder — revisit once baseline results exist (Phase 6/7)
+    pretrained: true
+    output_dim: 128
+    dropout: 0.3              # kept nonzero deliberately: reused for MC Dropout (Phase 13)
+
+  composition_branch:
+    hidden_layers: [64, 32]
+    output_dim: 32
+    dropout: 0.3
+
+  fusion:
+    strategy: "concat"        # concat image_branch.output_dim + composition_branch.output_dim
+    hidden_dim: 64
+
+  regression_head:
+    output_targets: 4          # yield_strength, UTS, elongation, reduction_of_area
+    activation: "linear"
+
+  uncertainty:
+    method: "mc_dropout"
+    n_forward_passes: 30
