@@ -8,12 +8,12 @@ the same quick 80/20 alloy-grouped split as the rest of Phase 6:
     - XGBoost
     - MLP (already built and trained in composition_only.py)
 
-This does NOT replace composition_only.py — it imports and reuses it.
+This does NOT replace composition_only.py, it imports and reuses it.
 
 IMPORTANT: the winner of this comparison becomes the official
 composition-only ablation baseline reported in the paper (Stage B /
 Experiment 7 / H1). The MLP is not automatically the winner just
-because it was built first — if a classical model wins here, THAT
+because it was built first if a classical model wins here, THAT
 model's results are what get reported as the ablation baseline, even
 though only the MLP can ever go inside the fused multimodal model
 (Stage B) since gradients must flow through both branches together.

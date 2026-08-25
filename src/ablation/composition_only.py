@@ -7,15 +7,15 @@ Scientific question this model answers (per the locked architecture):
 
 Simple MLP: 21 standardized composition values in, 4 property
 predictions out. This is one of the three required ablation baselines
-(composition-only, image-only, multimodal) — kept as a separately
+(composition-only, image-only, multimodal), kept as a separately
 trained, independent model, per the locked ablation design.
 
 Both inputs AND targets are standardized (mean 0, std 1) before
-training — see the earlier fix notes in docs/dataset_notes.md for why.
+training, see the earlier fix notes in docs/dataset_notes.md for why.
 
 Early stopping + best-checkpoint saving (added after the first real
 training run showed classic overfitting: train loss kept dropping past
-epoch ~90 while val loss started climbing back up — the model was
+epoch ~90 while val loss started climbing back up the model was
 starting to memorize the training rows instead of learning generalizable
 patterns). Settings are read from configs/training.yaml, not hardcoded,
 per the locked coding rules.

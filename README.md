@@ -2,7 +2,7 @@
 
 Predicting mechanical properties (yield strength, UTS, elongation, reduction of area)
 from paired SEM microstructure images and chemical composition, using an
-interpretable multimodal model — and checking whether the model's explanations
+interpretable multimodal model and checking whether the model's explanations
 (Grad-CAM, SHAP) agree with established metallurgical strengthening mechanisms
 (Hall-Petch, precipitation, solid solution, phase strengthening).
 
@@ -34,7 +34,7 @@ Verify the environment:
 python run.py
 ```
 
-This should load every file in `configs/` and print a confirmation —
+This should load every file in `configs/` and print a confirmation,
 nothing else happens yet.
 
 ## Project structure

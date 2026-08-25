@@ -24,8 +24,8 @@ this, not assumed):
     - composition_final.pt: target_stats computed fresh from the full
       246-row manifest at training time (train_final_composition.py,
       train_final() function). Composition features use the manifest's
-      precomputed "_scaled" columns — no separate stats to refit.
-    - image_final.pt: same pattern — target_stats from the full
+      precomputed "_scaled" columns, no separate stats to refit.
+    - image_final.pt: same pattern target_stats from the full
       manifest (train_final_image.py, train_final()).
     - multimodal_final.pt: target_stats AND composition mean/std both
       computed fresh from the full manifest (train_final_multimodal.py,
@@ -33,14 +33,14 @@ this, not assumed):
       the standardization matches what each checkpoint was actually
       trained against.
 
-KNOWN LIMITATION (locked decision, see project memory — Phase 13 dropout
+KNOWN LIMITATION (locked decision, see project memory Phase 13 dropout
 audit): the multimodal model's image branch (EfficientNet-B0 with its
 classifier replaced by nn.Identity()) has NO dropout layers anywhere in
 it. That was a deliberate Phase 7 architecture choice, kept as-is here
 rather than retrained, to avoid diverging from the architecture every
 other locked result (LOOCV, ablation, SHAP, Grad-CAM) was computed
 against. Consequence: the multimodal model's MC Dropout stochasticity
-comes ONLY from the composition branch and fusion head — the image
+comes ONLY from the composition branch and fusion head, the image
 branch's contribution is identical on every one of the N_PASSES runs.
 This must be stated plainly wherever multimodal uncertainty is reported.
 The composition-only and image-only models have no such gap; their

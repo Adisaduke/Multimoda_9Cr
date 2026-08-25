@@ -23,8 +23,8 @@ PATCHED (Claude, after auditing Duke's original version):
     1. make_safe_train_loader() — image/multimodal use EfficientNet-B0,
        which has internal BatchNorm layers. BatchNorm crashes on a
        training batch of exactly 1 sample (does NOT affect eval mode,
-       which uses running stats — val/test loaders are untouched).
-    2. Skip-if-already-completed check at the top of run_fold() — a
+       which uses running stats, val/test loaders are untouched).
+    2. Skip-if-already-completed check at the top of run_fold(), a
        Colab disconnect + restart previously redid every fold from
        scratch even though results were already safely saved to disk.
 """

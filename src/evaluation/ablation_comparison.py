@@ -3,12 +3,12 @@ Ablation Comparison — Module 9/10: Evaluation + Ablation Study.
 
 Reads every LOOCV fold's results.json (already on disk from Phase 8,
 for composition/image/multimodal), computes NMAE per fold using that
-fold's own saved target_stats (no leakage — stats were already fit
+fold's own saved target_stats (no leakage stats were already fit
 per-fold during LOOCV), and produces the fair, scale-normalized
 comparison table that actually answers H1: does multimodal beat
 composition-only and image-only?
 
-Raw MAE/R2 alone are misleading here — Yield/UTS (hundreds of MPa)
+Raw MAE/R2 alone are misleading here, Yield/UTS (hundreds of MPa)
 dominate any raw average over Elongation/RA (tens of %). NMAE fixes
 this the same way it did in Stage A.
 

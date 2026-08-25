@@ -6,13 +6,13 @@ Scientific question this module answers (per the locked architecture):
 "How should alloy chemistry be represented for learning?"
 
 Confirmed facts this module is built on (see docs/dataset_notes.md):
-- Re, Zr, and Y are 100% blank across every matched row — dropped
+- Re, Zr, and Y are 100% blank across every matched row dropped
 entirely (Re's only 15 real values in the full 400-row CSV
 belonged to CPJ-7G/CPJ-7I, both excluded from the 250 matched
 rows, so it becomes 100% empty once filtered to matched rows).
 - Some cells contain below-detection-limit strings like "<0.010"
 (confirmed: Mn, Mo, W, Nb, Al, Ta, V columns, only within certain
-HR alloys — P and Cu also have these strings but only in JMP rows,
+HR alloys, P and Cu also have these strings but only in JMP rows,
 which are already excluded from the matched dataset).
 - Genuine blanks mean "not detected" per the dataset's own
 documentation, i.e. that element is essentially absent.
@@ -27,7 +27,7 @@ manifest and was used for Phase 6's first-pass models.
 detection-limit strings converted, blanks filled) but WITHOUT
 standardizing. Added after Stage A v3.1's audit flagged that the
 global `*_scaled` values were computed on all 250 rows before any
-train/dev/test alloy split existed — meaning any later split
+train/dev/test alloy split existed, meaning any later split
 (Stage A's outer test set, Phase 8's LOOCV folds) would otherwise
 be evaluated using composition values that were indirectly
 influenced by the very data being held out. Downstream scripts

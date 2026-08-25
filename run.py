@@ -4,7 +4,7 @@ Main entry point for the Paper 3 multimodal 9% Cr steels pipeline.
 Per the locked Implementation Roadmap, this script grows one phase at
 a time. Right now (Phase 1 — Project Foundation) it only proves the
 environment and config system work. Do not add Phase 2+ calls here
-until those modules actually exist — an import of a module that
+until those modules actually exist, an import of a module that
 isn't built yet is exactly the kind of "build ahead of stable ground"
 this roadmap is designed to avoid.
 

@@ -1,12 +1,12 @@
 """
-Final Composition Model — trained on ALL 246 rows, no alloy held out.
+Final Composition Model trained on ALL 246 rows, no alloy held out.
 
 LOOCV's 87 checkpoints each deliberately exclude one alloy — none of
 them is a deployable/explainable "final" model. This script produces
 that final model: use a small validation split only to decide when to
 stop (early stopping), then retrain on the FULL dataset for that same
 number of epochs. This is standard practice once LOOCV has already
-given you an honest performance estimate — you no longer need to hold
+given you an honest performance estimate you no longer need to hold
 anything out, you just want the best-fit model for interpretation.
 
 Run: python -m src.evaluation.train_final_composition

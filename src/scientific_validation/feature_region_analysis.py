@@ -62,11 +62,11 @@ WHAT'S UNVERIFIED / WHAT TO CHECK
   tuned to your images. After running, open the top 5-10 ring_donut
   candidates' PNG overlays (via the png_file column, or reconstruct the
   path from image_index + property) and visually confirm the label is
-  reasonable. Adjust thresholds and re-run if it's over/under-flagging —
+  reasonable. Adjust thresholds and re-run if it's over/under-flagging
   this script is fast, no need to touch the model or re-run Grad-CAM.
 - Classifying a heatmap as "ring_donut" is a purely geometric statement
   about the activation map. It does NOT confirm the ring tracks a real
-  grain/phase boundary in the underlying SEM image — that still needs a
+  grain/phase boundary in the underlying SEM image that still needs a
   human eye on the overlay. This script only tells you which images are
   worth that closer look.
 - Assumes heatmaps are roughly centered on the sample region, matching
