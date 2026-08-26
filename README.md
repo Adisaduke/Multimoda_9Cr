@@ -10,8 +10,18 @@ Dataset: NETL EDX 9% Cr Steels (HR, CPJ, P92 alloy groups).
 
 ## Status
 
-Phase 1 — Project Foundation. Environment and config system only.
-No dataset, no trained models yet.
+## Status
+
+Complete. All 15 phases of the implementation roadmap finished: dataset
+validation, preprocessing, single-modality baselines (Stage A architecture
+comparison), multimodal model, leave-one-alloy-out cross-validation,
+ablation study, Grad-CAM and SHAP explainability, scientific validation
+against metallurgical strengthening theory, Monte Carlo Dropout uncertainty
+quantification, and publication figures/tables. This repository contains
+the source code and configuration files; trained model checkpoints and
+generated figures/tables are not included due to file size (available from
+the corresponding author on request). See `docs/roadmap.md` for the full
+phase breakdown.
 
 ## Setup
 
