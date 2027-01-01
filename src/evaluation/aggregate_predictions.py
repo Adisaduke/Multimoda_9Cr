@@ -16,7 +16,7 @@ results.json), and concatenates everything into one file:
     outputs/reports/all_predictions.csv
 
 That single file is what actually enables a parity plot (predicted vs true
-scatter), the per-fold aggregate CSVs you sent earlier (all_fold_results.csv)
+scatter) — the per-fold aggregate CSVs you sent earlier (all_fold_results.csv)
 only have summary metrics, not individual points, which is why that request
 was blocked until now.
 
@@ -33,7 +33,7 @@ WHAT'S UNVERIFIED / WHAT TO CHECK
 - Assumes predictions.csv always has the same column layout as the one you
   sent (Alloy, then <property>_true/<property>_pred pairs for all 4
   properties). If a file doesn't match, it's skipped with a printed warning
-  rather than crashing the whole run, check the warnings at the end.
+  rather than crashing the whole run — check the warnings at the end.
 """
 
 import glob

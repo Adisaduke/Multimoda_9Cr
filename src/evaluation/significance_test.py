@@ -1,11 +1,11 @@
 """
-Significance Test confirms whether the composition/image/multimodal
+Significance Test — confirms whether the composition/image/multimodal
 NMAE tie is statistically real, using a paired test across the SAME
 87 folds (same seed+fold, same held-out alloy) for each model pair.
-Paired because it's the same test cases each time, this is the
+Paired because it's the same test cases each time — this is the
 correct test, not an unpaired comparison.
 
-Uses only files already saved from Phase 8 LOOCV no training, no
+Uses only files already saved from Phase 8 LOOCV — no training, no
 GPU, seconds to run.
 
 Run: python -m src.evaluation.significance_test

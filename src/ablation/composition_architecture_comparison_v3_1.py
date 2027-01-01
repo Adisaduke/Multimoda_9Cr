@@ -35,7 +35,7 @@ COMPOSITION STANDARDIZATION (PATCHED)
     - Uses "*_raw" (unscaled) composition columns, not "*_scaled"
     - Mean/std computed from the TRAINING portion of each split ONLY
       (each CV fold's train side, or the full development set for the
-      final models) never from validation/test data, and never from
+      final models) — never from validation/test data, and never from
       the global 250-row scaling computed back in Phase 4.
     - This mirrors the pattern already used correctly for TARGET
       standardization in this same script.

@@ -17,7 +17,7 @@ Experimental design — mirrors composition_architecture_comparison_v3_1.py
 --------------------------------------------------------------------------
 OUTER TEST SET
     - SAME 6 alloys as composition Stage A (CPJ-1, CPJ-12, CPJ-16, CPJ-17,
-      HR60-T1, HR67-T1) reused deliberately, not re-sampled, so both
+      HR60-T1, HR67-T1) — reused deliberately, not re-sampled, so both
       Stage A comparisons are evaluated on the same held-out alloys.
 
 CROSS-VALIDATION
@@ -33,11 +33,11 @@ AUGMENTATION (locked, training data only, never val/test)
 TARGET STANDARDIZATION
     - Computed from the training portion of each CV fold only.
 
-GPU / DEVICE SUPPORT (this run Colab-oriented)
+GPU / DEVICE SUPPORT (this run — Colab-oriented)
     - Uses src.utils.device.get_device() to automatically train on GPU
       if available, CPU otherwise. Designed to run on Google Colab: the
       only things this script needs are src/, data/metadata/dataset_
-      manifest.csv, data/processed/, and configs/ copy just those to
+      manifest.csv, data/processed/, and configs/ — copy just those to
       Colab, run there, review results, then copy the trained checkpoint
       and any output tables back to the local project.
 
@@ -60,7 +60,7 @@ outputs/tables/stage_a_image/
 
 checkpoints/
     stage_a_image_<model_name>_best.pt   (one per model type, from the
-    final full-development-set training, these are the weights you'd
+    final full-development-set training — these are the weights you'd
     carry back from Colab to local once satisfied with the results)
 
 Run

@@ -9,7 +9,7 @@ Confirmed facts this module is built on (see docs/dataset_notes.md):
     - Every raw .bmp is 630x592.
     - Every image has a title label ("Electron Image N") baked into the
       top of the image and a scale bar ("100um" etc.) baked into the
-      bottom, both are real pixel content, not metadata, and must be
+      bottom — both are real pixel content, not metadata, and must be
       removed so the model (and Grad-CAM later) can't key off them.
     - A fixed crop of top=20, bottom=34, left=3, right=3 was tested and
       visually confirmed clean across images from multiple folders.
@@ -19,7 +19,7 @@ This module does three things, in order, per image:
     2. Resize — to a fixed size the CNN expects.
     3. Normalize — pixel values scaled to 0-1.
 
-It does NOT decide contrast enhancement or noise reduction, those are
+It does NOT decide contrast enhancement or noise reduction — those are
 optional per the blueprint ("if justified") and are deliberately left
 out until there's a concrete reason to add them.
 """
